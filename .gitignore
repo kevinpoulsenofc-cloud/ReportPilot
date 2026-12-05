@@ -1,0 +1,10 @@
+# Build outputs and signing keys — never publish these
+*.apk
+*.aab
+*.keystore
+*.jks
+*.idsig
+build/
+node_modules/
+*.log
+.DS_Store
