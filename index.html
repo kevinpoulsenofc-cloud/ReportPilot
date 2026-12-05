@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>ReportPilot — Personal Social Media Reporting &amp; Case Management</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard" aria-label="ReportPilot home">
+    <span class="brand-mark" aria-hidden="true">R</span>
+    <span class="brand-text"><strong>ReportPilot</strong><small data-i18n="tagline">ব্যক্তিগত রিপোর্ট ডেস্ক</small></span>
+  </a>
+  <div class="topbar-actions">
+    <button type="button" id="langToggle" class="chip-btn" data-action="toggle-lang" aria-label="Switch language / ভাষা বদলান">EN</button>
+    <button type="button" id="themeToggle" class="chip-btn" data-action="toggle-theme" aria-label="Toggle theme / থিম বদলান">🌙</button>
+  </div>
+</header>
+<nav class="mainnav" aria-label="Main navigation">
+  <a href="#/dashboard" data-nav="dashboard" data-i18n="nav_dashboard">ড্যাশবোর্ড</a>
+  <a href="#/platforms" data-nav="platforms" data-i18n="nav_platforms">প্ল্যাটফর্ম</a>
+  <a href="#/history?preset=fake" data-nav="fake" data-i18n="nav_fake">ফেক অ্যাকাউন্ট সেন্টার</a>
+  <a href="#/create" data-nav="create" data-i18n="nav_create">রিপোর্ট তৈরি</a>
+  <a href="#/evidence" data-nav="evidence" data-i18n="nav_evidence">এভিডেন্স সেন্টার</a>
+  <a href="#/generator" data-nav="generator" data-i18n="nav_generator">রিপোর্ট জেনারেটর</a>
+  <a href="#/tracker" data-nav="tracker" data-i18n="nav_tracker">সাবমিশন ট্র্যাকার</a>
+  <a href="#/followups" data-nav="followups" data-i18n="nav_followups">ফলো-আপ সেন্টার</a>
+  <a href="#/history" data-nav="history" data-i18n="nav_history">কেস হিস্ট্রি</a>
+  <a href="#/analytics" data-nav="analytics" data-i18n="nav_analytics">অ্যানালিটিক্স</a>
+  <a href="#/backup" data-nav="backup" data-i18n="nav_backup">ব্যাকআপ ও রিস্টোর</a>
+  <a href="#/settings" data-nav="settings" data-i18n="nav_settings">সেটিংস</a>
+</nav>
+<main id="view" class="container" tabindex="-1"></main>
+<footer class="footer">
+  <p data-i18n="footer_note">ReportPilot একটি ব্যক্তিগত কেস অর্গানাইজার। রিপোর্ট নিজে জমা দিতে হয় অফিসিয়াল চ্যানেলে; অ্যাপ কখনো স্বয়ংক্রিয়ভাবে রিপোর্ট পাঠায় না।</p>
+</footer>
+<dialog id="dlg" class="dialog" aria-labelledby="dlgTitle">
+  <div class="dialog-head">
+    <h2 id="dlgTitle"></h2>
+    <button type="button" class="icon-btn" data-action="close-dialog" aria-label="Close">×</button>
+  </div>
+  <div id="dlgBody" class="dialog-body"></div>
+</dialog>
+<dialog id="previewDlg" class="dialog preview-dialog" aria-labelledby="previewTitle">
+  <div class="dialog-head">
+    <h2 id="previewTitle"></h2>
+    <button type="button" class="icon-btn" data-action="close-preview" aria-label="Close">×</button>
+  </div>
+  <div id="previewBody" class="dialog-body"></div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
